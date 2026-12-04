@@ -1,0 +1,783 @@
+{
+  "s0": {
+    "text": "A simple vista, un anime llamado Urasekai Picnic suena a una tarde tranquila en el pasto. Pero no es un picnic cualquiera.",
+    "seconds": 6.723,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.007
+      },
+      {
+        "text": "simple",
+        "start": 0.007,
+        "end": 0.327
+      },
+      {
+        "text": "vista",
+        "start": 0.327,
+        "end": 0.727
+      },
+      {
+        "text": "un",
+        "start": 0.727,
+        "end": 0.807
+      },
+      {
+        "text": "anime",
+        "start": 0.807,
+        "end": 1.047
+      },
+      {
+        "text": "llamado",
+        "start": 1.047,
+        "end": 1.447
+      },
+      {
+        "text": "Urasekai",
+        "start": 1.447,
+        "end": 2.087
+      },
+      {
+        "text": "Picnic",
+        "start": 2.087,
+        "end": 2.487
+      },
+      {
+        "text": "suena",
+        "start": 2.727,
+        "end": 3.047
+      },
+      {
+        "text": "a",
+        "start": 3.047,
+        "end": 3.047
+      },
+      {
+        "text": "una",
+        "start": 3.047,
+        "end": 3.287
+      },
+      {
+        "text": "tarde",
+        "start": 3.287,
+        "end": 3.527
+      },
+      {
+        "text": "tranquila",
+        "start": 3.527,
+        "end": 3.847
+      },
+      {
+        "text": "en",
+        "start": 3.847,
+        "end": 3.927
+      },
+      {
+        "text": "el",
+        "start": 3.927,
+        "end": 4.087
+      },
+      {
+        "text": "pasto",
+        "start": 4.087,
+        "end": 4.487
+      },
+      {
+        "text": "Pero",
+        "start": 5.127,
+        "end": 5.367
+      },
+      {
+        "text": "no",
+        "start": 5.367,
+        "end": 5.447
+      },
+      {
+        "text": "es",
+        "start": 5.447,
+        "end": 5.607
+      },
+      {
+        "text": "un",
+        "start": 5.607,
+        "end": 5.687
+      },
+      {
+        "text": "picnic",
+        "start": 5.687,
+        "end": 6.007
+      },
+      {
+        "text": "cualquiera",
+        "start": 6.007,
+        "end": 6.487
+      }
+    ]
+  },
+  "s1": {
+    "text": "Sorawo, supuestamente, solo exploraba ruinas vacías para despejar la cabeza. Hasta que cruza un charco imposible y termina frente a leyendas urbanas vivas de internet.",
+    "seconds": 9.495,
+    "words": [
+      {
+        "text": "Sorawo",
+        "start": 0,
+        "end": 0.651
+      },
+      {
+        "text": "supuestamente",
+        "start": 0.891,
+        "end": 1.771
+      },
+      {
+        "text": "solo",
+        "start": 2.091,
+        "end": 2.331
+      },
+      {
+        "text": "exploraba",
+        "start": 2.331,
+        "end": 2.731
+      },
+      {
+        "text": "ruinas",
+        "start": 2.731,
+        "end": 3.051
+      },
+      {
+        "text": "vacías",
+        "start": 3.051,
+        "end": 3.451
+      },
+      {
+        "text": "para",
+        "start": 3.451,
+        "end": 3.691
+      },
+      {
+        "text": "despejar",
+        "start": 3.691,
+        "end": 4.011
+      },
+      {
+        "text": "la",
+        "start": 4.011,
+        "end": 4.171
+      },
+      {
+        "text": "cabeza",
+        "start": 4.171,
+        "end": 4.571
+      },
+      {
+        "text": "Hasta",
+        "start": 5.211,
+        "end": 5.451
+      },
+      {
+        "text": "que",
+        "start": 5.451,
+        "end": 5.531
+      },
+      {
+        "text": "cruza",
+        "start": 5.531,
+        "end": 5.771
+      },
+      {
+        "text": "un",
+        "start": 5.771,
+        "end": 5.931
+      },
+      {
+        "text": "charco",
+        "start": 5.931,
+        "end": 6.171
+      },
+      {
+        "text": "imposible",
+        "start": 6.171,
+        "end": 6.891
+      },
+      {
+        "text": "y",
+        "start": 6.891,
+        "end": 7.051
+      },
+      {
+        "text": "termina",
+        "start": 7.051,
+        "end": 7.371
+      },
+      {
+        "text": "frente",
+        "start": 7.371,
+        "end": 7.691
+      },
+      {
+        "text": "a",
+        "start": 7.691,
+        "end": 7.691
+      },
+      {
+        "text": "leyendas",
+        "start": 7.691,
+        "end": 8.251
+      },
+      {
+        "text": "urbanas",
+        "start": 8.251,
+        "end": 8.571
+      },
+      {
+        "text": "vivas",
+        "start": 8.571,
+        "end": 8.811
+      },
+      {
+        "text": "de",
+        "start": 8.811,
+        "end": 8.891
+      },
+      {
+        "text": "internet",
+        "start": 8.891,
+        "end": 9.451
+      }
+    ]
+  },
+  "s2": {
+    "text": "Pero esperen un segundo. Tras sobrevivir al primer encuentro, ninguna sale intacta: a Sorawo se le vuelve el ojo azul, y a Toriko se le transparenta la mano.",
+    "seconds": 8.534,
+    "words": [
+      {
+        "text": "Pero",
+        "start": 0,
+        "end": 0.102
+      },
+      {
+        "text": "esperen",
+        "start": 0.102,
+        "end": 0.342
+      },
+      {
+        "text": "un",
+        "start": 0.342,
+        "end": 0.422
+      },
+      {
+        "text": "segundo",
+        "start": 0.422,
+        "end": 0.982
+      },
+      {
+        "text": "Tras",
+        "start": 1.622,
+        "end": 1.782
+      },
+      {
+        "text": "sobrevivir",
+        "start": 1.782,
+        "end": 2.262
+      },
+      {
+        "text": "al",
+        "start": 2.262,
+        "end": 2.342
+      },
+      {
+        "text": "primer",
+        "start": 2.342,
+        "end": 2.582
+      },
+      {
+        "text": "encuentro",
+        "start": 2.582,
+        "end": 3.222
+      },
+      {
+        "text": "ninguna",
+        "start": 3.302,
+        "end": 3.622
+      },
+      {
+        "text": "sale",
+        "start": 3.622,
+        "end": 3.862
+      },
+      {
+        "text": "intacta",
+        "start": 3.862,
+        "end": 4.342
+      },
+      {
+        "text": "a",
+        "start": 4.902,
+        "end": 4.982
+      },
+      {
+        "text": "Sorawo",
+        "start": 4.982,
+        "end": 5.382
+      },
+      {
+        "text": "se",
+        "start": 5.382,
+        "end": 5.462
+      },
+      {
+        "text": "le",
+        "start": 5.462,
+        "end": 5.542
+      },
+      {
+        "text": "vuelve",
+        "start": 5.542,
+        "end": 5.862
+      },
+      {
+        "text": "el",
+        "start": 5.862,
+        "end": 5.942
+      },
+      {
+        "text": "ojo",
+        "start": 5.942,
+        "end": 6.022
+      },
+      {
+        "text": "azul",
+        "start": 6.022,
+        "end": 6.502
+      },
+      {
+        "text": "y",
+        "start": 6.822,
+        "end": 6.902
+      },
+      {
+        "text": "a",
+        "start": 6.902,
+        "end": 6.902
+      },
+      {
+        "text": "Toriko",
+        "start": 6.902,
+        "end": 7.302
+      },
+      {
+        "text": "se",
+        "start": 7.302,
+        "end": 7.382
+      },
+      {
+        "text": "le",
+        "start": 7.382,
+        "end": 7.462
+      },
+      {
+        "text": "transparenta",
+        "start": 7.462,
+        "end": 7.942
+      },
+      {
+        "text": "la",
+        "start": 7.942,
+        "end": 8.022
+      },
+      {
+        "text": "mano",
+        "start": 8.022,
+        "end": 8.342
+      }
+    ]
+  },
+  "s3": {
+    "text": "Al parecer, cada episodio es un expediente real: la risa de Hasshaku-sama, la Estación Kisaragi, y, casualmente, soldados atrapados donde nadie debería estar.",
+    "seconds": 8.903,
+    "words": [
+      {
+        "text": "Al",
+        "start": 0,
+        "end": 0.085
+      },
+      {
+        "text": "parecer",
+        "start": 0.085,
+        "end": 0.485
+      },
+      {
+        "text": "cada",
+        "start": 0.485,
+        "end": 0.565
+      },
+      {
+        "text": "episodio",
+        "start": 0.645,
+        "end": 0.965
+      },
+      {
+        "text": "es",
+        "start": 0.965,
+        "end": 1.125
+      },
+      {
+        "text": "un",
+        "start": 1.125,
+        "end": 1.125
+      },
+      {
+        "text": "expediente",
+        "start": 1.125,
+        "end": 1.605
+      },
+      {
+        "text": "real",
+        "start": 1.605,
+        "end": 2.085
+      },
+      {
+        "text": "la",
+        "start": 2.485,
+        "end": 2.565
+      },
+      {
+        "text": "risa",
+        "start": 2.565,
+        "end": 2.885
+      },
+      {
+        "text": "de",
+        "start": 2.885,
+        "end": 3.045
+      },
+      {
+        "text": "Hasshaku",
+        "start": 3.045,
+        "end": 3.365
+      },
+      {
+        "text": "sama",
+        "start": 3.365,
+        "end": 3.765
+      },
+      {
+        "text": "la",
+        "start": 4.165,
+        "end": 4.325
+      },
+      {
+        "text": "Estación",
+        "start": 4.325,
+        "end": 4.645
+      },
+      {
+        "text": "Kisaragi",
+        "start": 4.645,
+        "end": 5.285
+      },
+      {
+        "text": "y",
+        "start": 5.525,
+        "end": 5.925
+      },
+      {
+        "text": "casualmente",
+        "start": 5.925,
+        "end": 6.725
+      },
+      {
+        "text": "soldados",
+        "start": 6.805,
+        "end": 7.205
+      },
+      {
+        "text": "atrapados",
+        "start": 7.205,
+        "end": 7.765
+      },
+      {
+        "text": "donde",
+        "start": 7.765,
+        "end": 7.925
+      },
+      {
+        "text": "nadie",
+        "start": 7.925,
+        "end": 8.165
+      },
+      {
+        "text": "debería",
+        "start": 8.165,
+        "end": 8.405
+      },
+      {
+        "text": "estar",
+        "start": 8.405,
+        "end": 8.805
+      }
+    ]
+  },
+  "s4": {
+    "text": "Uno pensaría que jamás volverían a cruzar esa puerta. Pues no: regresan porque esos artefactos se venden muy bien... y alguien desapareció allá adentro.",
+    "seconds": 8.163,
+    "words": [
+      {
+        "text": "Uno",
+        "start": 0,
+        "end": 0.174
+      },
+      {
+        "text": "pensaría",
+        "start": 0.174,
+        "end": 0.654
+      },
+      {
+        "text": "que",
+        "start": 0.654,
+        "end": 0.734
+      },
+      {
+        "text": "jamás",
+        "start": 0.734,
+        "end": 0.974
+      },
+      {
+        "text": "volverían",
+        "start": 0.974,
+        "end": 1.374
+      },
+      {
+        "text": "a",
+        "start": 1.374,
+        "end": 1.454
+      },
+      {
+        "text": "cruzar",
+        "start": 1.454,
+        "end": 1.694
+      },
+      {
+        "text": "esa",
+        "start": 1.694,
+        "end": 1.934
+      },
+      {
+        "text": "puerta",
+        "start": 1.934,
+        "end": 2.334
+      },
+      {
+        "text": "Pues",
+        "start": 2.734,
+        "end": 2.894
+      },
+      {
+        "text": "no",
+        "start": 2.894,
+        "end": 3.214
+      },
+      {
+        "text": "regresan",
+        "start": 3.534,
+        "end": 4.174
+      },
+      {
+        "text": "porque",
+        "start": 4.174,
+        "end": 4.334
+      },
+      {
+        "text": "esos",
+        "start": 4.334,
+        "end": 4.494
+      },
+      {
+        "text": "artefactos",
+        "start": 4.574,
+        "end": 5.134
+      },
+      {
+        "text": "se",
+        "start": 5.134,
+        "end": 5.294
+      },
+      {
+        "text": "venden",
+        "start": 5.294,
+        "end": 5.534
+      },
+      {
+        "text": "muy",
+        "start": 5.534,
+        "end": 5.694
+      },
+      {
+        "text": "bien",
+        "start": 5.694,
+        "end": 6.014
+      },
+      {
+        "text": "y",
+        "start": 6.574,
+        "end": 6.734
+      },
+      {
+        "text": "alguien",
+        "start": 6.734,
+        "end": 6.894
+      },
+      {
+        "text": "desapareció",
+        "start": 6.894,
+        "end": 7.454
+      },
+      {
+        "text": "allá",
+        "start": 7.454,
+        "end": 7.614
+      },
+      {
+        "text": "adentro",
+        "start": 7.614,
+        "end": 8.094
+      }
+    ]
+  },
+  "s5": {
+    "text": "Son solo doce capítulos y todo cierra mucho peor de lo que parece. Aprieta el enlace del video acá abajo a la izquierda para verlo completo.",
+    "seconds": 7.188,
+    "words": [
+      {
+        "text": "Son",
+        "start": 0,
+        "end": 0.168
+      },
+      {
+        "text": "solo",
+        "start": 0.168,
+        "end": 0.408
+      },
+      {
+        "text": "doce",
+        "start": 0.408,
+        "end": 0.648
+      },
+      {
+        "text": "capítulos",
+        "start": 0.648,
+        "end": 1.208
+      },
+      {
+        "text": "y",
+        "start": 1.368,
+        "end": 1.528
+      },
+      {
+        "text": "todo",
+        "start": 1.528,
+        "end": 1.688
+      },
+      {
+        "text": "cierra",
+        "start": 1.688,
+        "end": 1.928
+      },
+      {
+        "text": "mucho",
+        "start": 1.928,
+        "end": 2.168
+      },
+      {
+        "text": "peor",
+        "start": 2.168,
+        "end": 2.408
+      },
+      {
+        "text": "de",
+        "start": 2.408,
+        "end": 2.488
+      },
+      {
+        "text": "lo",
+        "start": 2.488,
+        "end": 2.568
+      },
+      {
+        "text": "que",
+        "start": 2.568,
+        "end": 2.648
+      },
+      {
+        "text": "parece",
+        "start": 2.648,
+        "end": 3.128
+      },
+      {
+        "text": "Aprieta",
+        "start": 3.928,
+        "end": 4.248
+      },
+      {
+        "text": "el",
+        "start": 4.248,
+        "end": 4.328
+      },
+      {
+        "text": "enlace",
+        "start": 4.328,
+        "end": 4.648
+      },
+      {
+        "text": "del",
+        "start": 4.648,
+        "end": 4.728
+      },
+      {
+        "text": "video",
+        "start": 4.728,
+        "end": 5.128
+      },
+      {
+        "text": "acá",
+        "start": 5.208,
+        "end": 5.448
+      },
+      {
+        "text": "abajo",
+        "start": 5.448,
+        "end": 5.608
+      },
+      {
+        "text": "a",
+        "start": 5.608,
+        "end": 5.688
+      },
+      {
+        "text": "la",
+        "start": 5.688,
+        "end": 5.768
+      },
+      {
+        "text": "izquierda",
+        "start": 5.768,
+        "end": 6.168
+      },
+      {
+        "text": "para",
+        "start": 6.168,
+        "end": 6.328
+      },
+      {
+        "text": "verlo",
+        "start": 6.328,
+        "end": 6.568
+      },
+      {
+        "text": "completo",
+        "start": 6.568,
+        "end": 7.128
+      }
+    ]
+  }
+}

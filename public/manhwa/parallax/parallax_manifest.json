@@ -1,0 +1,38 @@
+[
+  {
+    "id": "hero_01",
+    "bg": "manhwa/parallax/hero_01_bg.png",
+    "fg": "manhwa/parallax/hero_01_fg.png",
+    "bg_width": 636,
+    "bg_height": 354,
+    "fg_width": 347,
+    "fg_height": 360
+  },
+  {
+    "id": "hero_02",
+    "bg": "manhwa/parallax/hero_02_bg.png",
+    "fg": "manhwa/parallax/hero_02_fg.png",
+    "bg_width": 636,
+    "bg_height": 354,
+    "fg_width": 434,
+    "fg_height": 316
+  },
+  {
+    "id": "hero_03",
+    "bg": "manhwa/parallax/hero_03_bg.png",
+    "fg": "manhwa/parallax/hero_03_fg.png",
+    "bg_width": 636,
+    "bg_height": 354,
+    "fg_width": 469,
+    "fg_height": 360
+  },
+  {
+    "id": "hero_04",
+    "bg": "manhwa/parallax/hero_04_bg.png",
+    "fg": "manhwa/parallax/hero_04_fg.png",
+    "bg_width": 636,
+    "bg_height": 354,
+    "fg_width": 420,
+    "fg_height": 337
+  }
+]
